@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenner - Live Comercial</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,700;0,800;0,900;1,300&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            orange: '#F44E0E',
+                            dark: '#111111',
+                        },
+                        kenner: {
+                            orange: '#F44E0E',
+                            dark: '#111111',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body class="min-h-screen flex flex-col relative overflow-x-hidden bg-zinc-900 text-white">
+
+    <header class="hidden md:block w-full py-1 bg-brand-dark z-50 relative border-b border-zinc-800">
+        <div class="max-w-[1024px] mx-auto flex justify-center items-center px-4 lg:px-8">
+            <img src="img/logotipoKENNER-04.png" alt="Logo Kenner" class="h-5 md:h-6 w-auto object-contain">
+        </div>
+    </header>
+
+    <div
+        class="w-full bg-brand-orange text-white px-2 md:px-4 flex flex-col md:flex-row justify-center items-center gap-2 md:gap-6 sticky top-0 z-[60] transition-all duration-300 py-3 md:py-2 md:min-h-[54px]">
+
+        <span id="rotulo-contagem" class="hidden md:inline text-xs md:text-sm font-medium tracking-wide">FALTAM</span>
+
+        <div class="flex items-center gap-1 md:gap-3 text-center h-full">
+            <div class="flex flex-col items-center justify-center">
+                <div class="bg-black/20 text-white text-lg md:text-xl font-semibold py-0.5 px-2 rounded min-w-[38px] md:min-w-[45px] leading-tight"
+                    id="dias">00</div>
+                <span
+                    class="text-[7px] md:text-[8px] mt-0.5 font-bold uppercase tracking-widest leading-none">dias</span>
+            </div>
+            <span class="text-lg font-bold md:-mt-3">:</span>
+            <div class="flex flex-col items-center justify-center">
+                <div class="text-lg md:text-xl font-semibold py-0.5 px-2 min-w-[38px] md:min-w-[40px] leading-tight"
+                    id="horas">00</div>
+                <span
+                    class="text-[7px] md:text-[8px] mt-0.5 font-bold uppercase tracking-widest leading-none">horas</span>
+            </div>
+            <span class="text-lg font-bold md:-mt-3">:</span>
+            <div class="flex flex-col items-center justify-center">
+                <div class="text-lg md:text-xl font-semibold py-0.5 px-2 min-w-[38px] md:min-w-[40px] leading-tight"
+                    id="minutos">00</div>
+                <span
+                    class="text-[7px] md:text-[8px] mt-0.5 font-bold uppercase tracking-widest leading-none">minutos</span>
+            </div>
+            <span class="text-lg font-bold md:-mt-3">:</span>
+            <div class="flex flex-col items-center justify-center">
+                <div class="text-lg md:text-xl font-semibold py-0.5 px-2 min-w-[38px] md:min-w-[40px] leading-tight"
+                    id="segundos">00</div>
+                <span
+                    class="text-[7px] md:text-[8px] mt-0.5 font-bold uppercase tracking-widest leading-none">segundos</span>
+            </div>
+        </div>
+
+        <div class="hidden md:block w-px h-6 bg-white/30"></div>
+
+        <span class="hidden md:inline text-xs md:text-sm font-black uppercase tracking-wider text-center">
+            DIA 13/08 - ÀS 18H30
+            <span class="text-[0.55rem] md:text-[0.65rem] font-bold">(HORÁRIO DE BRASÍLIA)</span>
+        </span>
+    </div>
+
+    <div id="fundo-principal" class="w-full flex-grow relative overflow-hidden">
+
+        <main id="conteudo-principal"
+            class="w-full flex flex-col items-center justify-start relative z-10">
+
+            <div id="bloco-conteudo"
+                class="w-full flex flex-col items-center text-center relative z-10 px-[5%] pt-[2rem] pb-[1.5rem]">
+
+                <img src="img/logotipoKENNER-04.png" alt="Kenner"
+                    class="h-[2rem] object-contain mb-[1rem]"
+                    style="max-width: 100%;">
+
+                <h1 class="text-[clamp(2.5rem,8vw,4.5rem)] font-black tracking-tight leading-none uppercase text-white">
+                    Live Comercial
+                </h1>
+
+                <div class="flex items-center gap-[0.75rem] mt-[1rem]">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"
+                        class="text-brand-orange shrink-0" style="width: clamp(1.25rem, 3vw, 2rem); height: clamp(1.25rem, 3vw, 2rem);">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <div class="text-[clamp(1.1rem,3vw,1.75rem)] tracking-tight text-white flex items-baseline gap-[0.5rem]">
+                        <span class="font-bold">13 de Agosto</span>
+                        <span class="font-light italic text-gray-300">18:30h BRT</span>
+                    </div>
+                </div>
+
+                <a href="https://www.youtube.com" target="_blank"
+                    class="w-full border border-zinc-500 hover:border-brand-orange transition-colors duration-300 rounded-lg px-[1.25rem] py-[0.75rem] flex items-center justify-center gap-[0.75rem] group mt-[1rem]"
+                    style="max-width: 28rem;">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="text-brand-orange w-6 h-6 shrink-0">
+                        <path
+                            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+                    </svg>
+                    <span class="text-[0.8125rem] font-bold tracking-wide text-white">
+                        AO VIVO NO YOUTUBE | <span class="text-brand-orange">CLIQUE AQUI</span>
+                    </span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"
+                        class="text-gray-300 group-hover:text-white transition-colors shrink-0">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                </a>
+
+                <p class="text-[clamp(0.8rem,2vw,1rem)] text-gray-200 leading-relaxed font-medium mt-[0.75rem]"
+                    style="max-width: 30rem;">
+                    Confira as novidades da coleção Verão 26, que irão movimentar o final do ano e aproveite
+                    benefícios <span class="text-brand-orange font-bold">exclusivos</span> oferecidos somente para os
+                    participantes da live.
+                </p>
+
+                <div class="w-full flex flex-col items-center gap-[0.75rem] mt-[0.75rem]" style="max-width: 30rem;">
+                    <h3 class="text-brand-orange text-[0.6875rem] font-bold tracking-[0.4em] uppercase">
+                        P R O G R A M A Ç Ã O
+                    </h3>
+
+                    <div
+                        class="w-full border border-zinc-500 rounded-2xl py-[0.875rem] px-[1.25rem] grid grid-cols-2 gap-[0.75rem]">
+
+                        <div class="flex items-center gap-[0.5rem]">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                class="text-brand-orange w-5 h-5 shrink-0">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                            </svg>
+                            <span class="text-[0.625rem] text-white leading-tight font-medium">Abertura</span>
+                        </div>
+
+                        <div class="flex items-center gap-[0.5rem]">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                class="text-brand-orange w-5 h-5 shrink-0">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <span class="text-[0.625rem] text-white leading-tight font-medium">Destaques<br>da
+                                coleção</span>
+                        </div>
+
+                        <div class="flex items-center gap-[0.5rem]">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                class="text-brand-orange w-5 h-5 shrink-0">
+                                <path d="M3 3v18h18"></path>
+                                <path d="m19 9-5 5-4-4-3 3"></path>
+                                <path d="M19 9h-4"></path>
+                                <path d="M19 9v4"></path>
+                            </svg>
+                            <span
+                                class="text-[0.625rem] text-white leading-tight font-medium">Oportunidades<br>comerciais</span>
+                        </div>
+
+                        <div class="flex items-center gap-[0.5rem]">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                class="text-brand-orange w-5 h-5 shrink-0">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                            <span class="text-[0.625rem] text-white leading-tight font-medium">Momento<br>de
+                                interação</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <a href="https://forms.cloud.microsoft/r/C93CjNK1ns" target="_blank"
+                    class="w-full bg-brand-orange hover:bg-[#d8400a] text-white font-extrabold py-[1rem] px-[2rem] rounded-full transition-colors duration-300 text-[0.8125rem] tracking-wide text-center shadow-lg mt-[0.75rem]"
+                    style="max-width: 28rem;">
+                    CLIQUE AQUI E FAÇA SEU CADASTRO
+                </a>
+
+                <p class="text-[0.625rem] text-gray-300 leading-snug font-medium mt-[0.5rem]"
+                    style="max-width: 24rem;">
+                    Garanta seu acesso e aproveite vantagens especiais<br> disponíveis somente para os participantes da
+                    live.
+                </p>
+
+            </div>
+
+            <div id="area-sandalia" class="w-full relative flex items-center justify-center">
+                <img id="imagem-sandalia" src="img/987409187320.png" alt="Sandália Kenner"
+                    class="object-contain relative z-10" style="max-width: 150%;">
+            </div>
+
+        </main>
+
+    </div>
+
+    <footer class="w-full bg-brand-dark text-gray-400 py-[10px] border-t border-zinc-800 z-50 relative">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-2">
+            <img src="img/logotipoKENNER-04.png" alt="Logo Kenner"
+                class="hidden md:block h-5 md:h-6 w-auto object-contain">
+            <div class="text-xs md:text-sm text-center md:text-left font-light tracking-wide">
+                &copy; 2026 Kenner. Todos os direitos reservados.
+            </div>
+            <div class="flex items-center gap-6 text-sm font-medium">
+                <div class="hidden md:block w-px h-4 bg-zinc-700"></div>
+                <a href="https://www.instagram.com/kenner/?hl=pt" target="_blank"
+                    class="hover:text-brand-orange transition-colors duration-300" aria-label="Instagram">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd"
+                            d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
