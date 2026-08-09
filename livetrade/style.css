@@ -77,21 +77,13 @@ img {
 }
 
 #imagem-sandalia {
-    width: 85%;
-    max-width: 30rem;
-    transition: transform 0.1s ease-out;
-    will-change: transform;
+    width: 130%;
     filter: drop-shadow(0 1.5rem 3rem rgba(0, 0, 0, 0.5));
 }
 
 @media (max-width: 25rem) {
     #area-sandalia {
         margin-top: -5.5rem;
-    }
-
-    #imagem-sandalia {
-        width: 80%;
-        max-width: 21rem;
     }
 }
 
@@ -107,6 +99,178 @@ img {
     #bloco-conteudo {
         padding-left: 8%;
         padding-right: 8%;
+    }
+}
+
+@media (max-width: 1079px) {
+    body {
+        overflow: hidden;
+        height: 100vh;
+        height: 100dvh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    #fundo-principal {
+        flex: 1;
+        height: auto;
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    #conteudo-principal {
+        height: 100%;
+        position: relative;
+    }
+
+    #area-sandalia {
+        position: absolute;
+        top: 55%;
+        right: -15%;
+        transform: translateY(-40%);
+        width: 105%;
+        margin-top: 0;
+        padding-bottom: 0;
+        z-index: 2;
+        pointer-events: none;
+    }
+
+    #imagem-sandalia {
+        width: 170%;
+        pointer-events: auto;
+    }
+
+    #bloco-conteudo {
+        position: relative;
+        z-index: 10;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 1rem 5% 0.75rem;
+    }
+
+    #bloco-conteudo img {
+        margin-bottom: 0.5rem;
+    }
+
+    #bloco-conteudo h1 {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+    }
+
+    #bloco-conteudo .flex.items-center.gap-\[0\.75rem\] {
+        margin-top: 0.5rem;
+    }
+
+    #bloco-conteudo a[href*="youtube"] {
+        margin-top: 0.5rem;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+    }
+
+    #bloco-conteudo p {
+        margin-top: 0.5rem;
+    }
+
+    #bloco-conteudo>div:last-of-type {
+        margin-top: 0.5rem;
+    }
+
+    #bloco-conteudo a[href*="forms"] {
+        margin-top: 0.5rem;
+        padding-top: 0.75rem;
+        padding-bottom: 0.75rem;
+    }
+
+    #bloco-conteudo>p:last-child {
+        margin-top: 0.25rem;
+    }
+
+    footer {
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 1079px) and (max-height: 700px) {
+    #bloco-conteudo {
+        padding: 0.5rem 5% 0.25rem;
+    }
+
+    #bloco-conteudo img {
+        height: 1.25rem;
+        margin-bottom: 0.25rem;
+    }
+
+    #bloco-conteudo h1 {
+        font-size: clamp(1.75rem, 7vw, 2.2rem);
+    }
+
+    #bloco-conteudo p {
+        margin-top: 0.25rem;
+        font-size: 0.75rem;
+    }
+
+    #bloco-conteudo a[href*="youtube"],
+    #bloco-conteudo a[href*="forms"] {
+        margin-top: 0.25rem;
+        padding-top: 0.375rem;
+        padding-bottom: 0.375rem;
+    }
+
+    #bloco-conteudo>div:last-of-type {
+        margin-top: 0.25rem;
+    }
+
+    #bloco-conteudo>p:last-child {
+        margin-top: 0.125rem;
+    }
+}
+
+@media (min-width: 300px) and (max-width: 400px) {
+    #area-sandalia {
+        top: 47%;
+    }
+}
+
+@media (min-width: 401px) and (max-width: 500px) {
+    #area-sandalia {
+        top: 52%;
+    }
+}
+
+@media (min-width: 501px) and (max-width: 600px) {
+    #area-sandalia {
+        top: 57%;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 700px) {
+    #area-sandalia {
+        top: 62%;
+    }
+}
+
+@media (min-width: 701px) and (max-width: 800px) {
+    #area-sandalia {
+        top: 67%;
+    }
+}
+
+@media (min-width: 801px) and (max-width: 900px) {
+    #area-sandalia {
+        top: 72%;
+    }
+}
+
+@media (min-width: 901px) and (max-width: 1000px) {
+    #area-sandalia {
+        top: 77%;
+    }
+}
+
+@media (min-width: 1001px) and (max-width: 1079px) {
+    #area-sandalia {
+        top: 82%;
     }
 }
 
