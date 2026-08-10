@@ -17,7 +17,7 @@ img {
 }
 
 #fundo-principal {
-    background-image: url('img/98347892379484832798.png');
+    background-image: url('img/98347892379484832798.png?v=3');
     background-repeat: no-repeat;
     background-position: center bottom;
     background-size: cover;
@@ -27,7 +27,7 @@ img {
 
 @media (min-width: 1080px) {
     #fundo-principal {
-        background-image: url('img/84761093847109238.png');
+        background-image: url('img/84761093847109238.png?v=3');
         background-position: center center;
         background-size: cover;
         background-attachment: fixed;
@@ -124,6 +124,7 @@ img {
         -webkit-overflow-scrolling: touch;
         display: flex;
         flex-direction: column;
+        padding-top: 4.5rem;
     }
 
     #fundo-principal::-webkit-scrollbar {
