@@ -21,6 +21,7 @@ img {
     background-repeat: no-repeat;
     background-position: center bottom;
     background-size: cover;
+    background-attachment: fixed;
 }
 
 @media (min-width: 1080px) {
@@ -28,6 +29,7 @@ img {
         background-image: url('img/84761093847109238.png');
         background-position: center center;
         background-size: cover;
+        background-attachment: fixed;
     }
 }
 
