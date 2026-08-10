@@ -353,10 +353,9 @@ img {
 
 @media (min-width: 67.5rem) {
     #fundo-principal {
-        height: calc(100vh - 2rem - 3.375rem - 2.5rem);
-        min-height: 30rem;
+        height: auto;
+        min-height: 100vh;
         overflow-y: auto;
-        -webkit-overflow-scrolling: touch;
     }
 
     #fundo-principal::-webkit-scrollbar {
