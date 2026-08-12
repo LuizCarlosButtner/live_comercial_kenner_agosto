@@ -16,7 +16,7 @@ if (imagemSandalia) {
 
         // Cria a imagem ampliada
         const img = document.createElement("img");
-        img.src = imagemSandalia.src;
+        img.src = imagemSandalia.dataset.fullscreenSrc || imagemSandalia.src;
         img.className = "max-w-[90vw] max-h-[90vh] object-contain transition-transform duration-500 scale-50";
 
         overlay.appendChild(img);
